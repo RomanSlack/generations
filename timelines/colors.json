@@ -1,0 +1,13 @@
+{
+  "size": [1920, 1080], "fps": 60, "audio": "audio/generations.wav", "bpm": 154.0, "offset": 0.06,
+  "clips": [
+    { "from": 0,  "to": 16, "shader": "rings",   "colors": ["#07060f", "#ff3b1f", "#ff5fb8", "#5a2bff", "#ffd9c2"], "params": [0, 0, 0, 0],       "fx": [0.90, 0.012, 0.006, 0.35] },
+    { "from": 16, "to": 24, "shader": "rings",   "colors": ["#07060f", "#ff3b1f", "#5a2bff", "#ff5fb8", "#120a3a"], "params": [1, 1, 0, 0],       "fx": [0, 0, 0.006, 0.08] },
+    { "from": 24, "to": 31, "shader": "bars",    "colors": ["#07060f", "#5a2bff", "#ff3b1f", "#d6ff2e", "#ff5fb8"], "params": [16, 0, 0, 0],      "fx": [0.55, 0.01, 0.010, 0.12] },
+    { "from": 31, "to": 32, "shader": "slam",    "colors": ["#07060f", "#d6ff2e", "#ff3b1f", "#07060f", "#ffffff"], "params": [22, 0, 0, 0],      "fx": [0, 0, 0.020, 0.15] },
+    { "from": 32, "to": 48, "shader": "liquid",  "colors": ["#050409", "#d6ff2e", "#5a2bff", "#ff3b1f", "#ff5fb8"], "params": [15, 0.8, 0.28, 0], "fx": [0.45, 0.01, 0.008, 0.18] },
+    { "from": 48, "to": 60, "shader": "tunnel",  "colors": ["#050409", "#5a2bff", "#ff5fb8", "#2b1290", "#ff3b1f"], "params": [12, 0.6, 0.35, 0], "fx": [0.70, 0.02, 0.010, 0.25] },
+    { "from": 60, "to": 63, "shader": "implode", "colors": ["#050409", "#ffffff", "#5a2bff", "#ff5fb8", "#ff3b1f"], "params": [0, 0, 0, 0],       "fx": [0.80, 0, 0.004, 0.30] },
+    { "from": 63, "to": 64, "shader": "slam",    "colors": ["#07060f", "#ff3b1f", "#ffffff", "#ff3b1f", "#d6ff2e"], "params": [30, 0, 0, 0],      "fx": [0, 0, 0.030, 0.20] }
+  ]
+}
