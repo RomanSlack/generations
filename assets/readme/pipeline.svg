@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-label="Pipeline: song, audio analysis, GPU shaders, hardware encoder. timeline.json controls the shaders."><rect width="1000" height="330" rx="18" fill="#0b0b0a"/>
+<line x1="240" x2="280" y1="95" y2="95" stroke="#d97757" stroke-width="4" stroke-dasharray="8 6"><animate attributeName="stroke-dashoffset" from="14" to="0" dur="0.39s" repeatCount="indefinite"/></line>
+<line x1="480" x2="520" y1="95" y2="95" stroke="#d97757" stroke-width="4" stroke-dasharray="8 6"><animate attributeName="stroke-dashoffset" from="14" to="0" dur="0.39s" repeatCount="indefinite"/></line>
+<line x1="720" x2="760" y1="95" y2="95" stroke="#d97757" stroke-width="4" stroke-dasharray="8 6"><animate attributeName="stroke-dashoffset" from="14" to="0" dur="0.39s" repeatCount="indefinite"/></line>
+<rect x="40" y="34" width="200" height="122" rx="12" fill="#1d1c1a" stroke="#2a2926" stroke-width="2"/>
+<text x="140" y="74" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#faf9f5">SONG</text>
+<text x="140" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#9a978e">any audio file</text>
+<text x="140" y="134" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#9a978e">ffmpeg decode</text>
+<rect x="280" y="34" width="200" height="122" rx="12" fill="#1d1c1a" stroke="#2a2926" stroke-width="2"/>
+<text x="380" y="74" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#faf9f5">LISTEN</text>
+<text x="380" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#9a978e">bass, mids, highs</text>
+<text x="380" y="134" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#9a978e">hits, per frame</text>
+<rect x="520" y="34" width="200" height="122" rx="12" fill="#d97757" stroke="#d97757" stroke-width="2"/>
+<text x="620" y="74" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#0b0b0a">DRAW</text>
+<text x="620" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#0b0b0a">WGSL shaders</text>
+<text x="620" y="134" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#0b0b0a">on the GPU</text>
+<rect x="760" y="34" width="200" height="122" rx="12" fill="#1d1c1a" stroke="#2a2926" stroke-width="2"/>
+<text x="860" y="74" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#faf9f5">ENCODE</text>
+<text x="860" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#9a978e">NVENC h264</text>
+<text x="860" y="134" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#9a978e">straight to mp4</text>
+<line x1="620" x2="620" y1="222" y2="160" stroke="#d97757" stroke-width="4" stroke-dasharray="8 6"><animate attributeName="stroke-dashoffset" from="14" to="0" dur="0.39s" repeatCount="indefinite"/></line><rect x="280" y="222" width="680" height="74" rx="12" fill="none" stroke="#d97757" stroke-width="2"/><text x="620" y="253" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="700" fill="#faf9f5">timelines/*.json</text><text x="620" y="281" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#9a978e">shots in beats, colors, params, effects, images</text></svg>
