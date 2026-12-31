@@ -21,6 +21,7 @@
   &nbsp;·&nbsp; <a href="#the-film">Storyboard</a>
   &nbsp;·&nbsp; <a href="#run-it">Run it</a>
   &nbsp;·&nbsp; <a href="#make-your-own">Make your own</a>
+  &nbsp;·&nbsp; <a href="PROMPTS.md">The prompts</a>
 </p>
 
 > [!WARNING]
@@ -110,6 +111,7 @@ A film is a list of shots. Edit the JSON or a shader and render again. Nothing t
 | [`timelines/`](timelines) | The edits, in beats |
 | [`scripts/`](scripts) | Beat grid finder, logo baker, shake checker |
 | [`assets/`](assets) | Logo files and everything on this page |
+| [`PROMPTS.md`](PROMPTS.md) | The seven messages that made all of this |
 
 ---
 
